@@ -1,0 +1,4 @@
+# Surface Laptop 7 13.8": lid-close suspend hangs while the lid switch (gpio-keys)
+# can wake the system. Wake with the power button instead.
+# Keep this file until omacom/omarchy#22503 is marked fixed.
+ACTION=="add|change", SUBSYSTEM=="platform", KERNEL=="gpio-keys", ATTR{power/wakeup}="disabled"
